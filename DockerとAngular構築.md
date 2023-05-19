@@ -178,7 +178,7 @@ Angularチームにプロジェクトの情報を送るか聞かれる。
 そのまま **Enter** でデフォルトのNoを選択。
 
 ```Shell
-$ root@bd74276fdb32:/projects# ng new quiz-app
+$ root@bd74276fdb32:/projects# ng new angular-app
 ? Would you like to share pseudonymous usage data about this project with the 
 Angular Team
 at Google under Google's Privacy Policy at https://policies.google.com/privacy.
