@@ -62,6 +62,7 @@ $ docker compose up
 ```
 
 imageが作成されコンテナが起動する。
+
 かかった時間: 1分しないくらい
 
 <details><summary>完了後のターミナル</summary>
@@ -111,6 +112,7 @@ angular_1  | Type ".help" for more information.
 ## Angularプロジェクトの作成
 
 まずはコンテナに入る。
+
 コンテナは起動したまま、別のターミナルを立ち上げて以下のコマンドを実行する。
 
 ```Shell
@@ -172,6 +174,7 @@ $ ng new angular-app
 ```
 
 Angularチームにプロジェクトの情報を送るか聞かれる。
+
 そのまま **Enter** でデフォルトのNoを選択。
 
 ```Shell
@@ -184,6 +187,7 @@ details and how to change this setting, see https://angular.io/analytics. (y/N)
 ```
 
 routingを追加するか聞かれる。
+
 最初からあった方が便利なので **yを入力しEnter**
 
 ```Shell
@@ -191,6 +195,7 @@ routingを追加するか聞かれる。
 ```
 
 スタイルシートは何を使うか聞かれる。
+
 SCSSを使いたいので **矢印キーで選択してEnter**
 
 ```Shell
@@ -202,6 +207,7 @@ SCSSを使いたいので **矢印キーで選択してEnter**
 ```
 
 パッケージのインストールが開始する。
+
 かかった時間: 5分くらい
 
 <details><summary>完了後のターミナル</summary>
@@ -249,6 +255,7 @@ CREATE angular-app/src/assets/.gitkeep (0 bytes)
 ## Agnularを起動する
 
 コンテナを起動し、コンテナ内に入った状態で以下のコマンドを実行し、Angularを起動する。
+
 かかった時間: 1分くらい
 
 ```Shell
