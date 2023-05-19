@@ -357,6 +357,8 @@ Angularを起動しているターミナル上で `Ctrl+C`
 
 `Dockerfile`を以下のように書き換える。
 
+バージョンを書き換えている場合は注意。
+
 ```dockerfile
 FROM node:18-bullseye-slim
 
